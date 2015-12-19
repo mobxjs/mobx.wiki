@@ -1,5 +1,5 @@
 **Background and Fundamentals**
-* Philosophy, terminology, key concepts, benefits 
+* Philosophy, terminology, key concepts, benefits, thinking in Mobservable (maximize computations, minimize state size) 
 * Amazing Examples - demonstrate the the advantages / differences
    * Compare and contrast with Flux approaches
    * Meteor Tracker comparison and problems solved: https://medium.com/@faceyspacey/the-evolution-of-tracker-solutions-to-its-core-problems-4b9cb90d479a#.5fd0nzli7
@@ -20,6 +20,7 @@
 
 **Design Patterns**
 * Transactions
+* Expression composition
 * Transformations
   * describe how they work: in which situations are they useful, how to manage lifecycles of generated objects
   * how to register dependencies (and where not to) 
@@ -31,6 +32,8 @@
   * Computed state
 
 **Pitfalls and Common Solutions**
+* Anti pattern: update state in reaction to state updates
+* Creating one-time reactions for loading, clean-up etc using `when`
 * Watching for a value change and cascading updates - for example, the user clicks on a list item, the item's isActive property is set, and you want to update the the UI Store without creating a cycle
 * Asynchronous data fetching - for example, using autorun to watch for a change, fetch a value from the server, then updating an observable. Is there a way to do this with asynchronous computed values? what about if a second change occurs mid-fetch? 
 * Multiple transformation - I think the API currently only supports a single transformation, but maybe needs to be expanded (eg. one per transformation instance)
