@@ -9,7 +9,7 @@
   * Building Blocks - observable, computed, reaction (?), action
   * Types - values, arrays, maps, sets
   * Examples - how to build collections of state (POJS, ES5, Decorators, Typed)
-  * Helpers - peek, untracked, autorun, autorunAsync, autorunUntil
+  * Helpers - peek, untracked, autorun, autorunAsync, autorunUntil, expr
 
 **React Design Patterns**
 * UI and Domain Stores (from current docs)
