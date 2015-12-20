@@ -34,10 +34,11 @@
 **Pitfalls and Common Solutions**
 * Anti pattern: update state in reaction to state updates
 * Creating one-time reactions for loading, clean-up etc using `when`
-* Watching for a value change and cascading updates - for example, the user clicks on a list item, the item's isActive property is set, and you want to update the the UI Store without creating a cycle
+* Watching for a value change and cascading updates - for example, the user clicks on a list item, the item's isActive property is set, and you want to update the the UI Store without creating a cycle (https://github.com/mweststrate/mobservable/issues/72)
 * Asynchronous data fetching - for example, using autorun to watch for a change, fetch a value from the server, then updating an observable. Is there a way to do this with asynchronous computed values? what about if a second change occurs mid-fetch? 
 * Multiple transformation - I think the API currently only supports a single transformation, but maybe needs to be expanded (eg. one per transformation instance)
-* How to avoid untracked
+* How to avoid using untracked
+* How to architect a reusable component that uses mobservable internally, but integrates with non-mobservable components - should store observables in component state and use an unwrap function to pass data out?
 
 **Tips and Tricks / Cool Stuff**
 * Debugging
