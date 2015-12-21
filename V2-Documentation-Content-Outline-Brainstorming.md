@@ -39,6 +39,8 @@
 * Multiple transformation - I think the API currently only supports a single transformation, but maybe needs to be expanded (eg. one per transformation instance)
 * How to avoid using untracked
 * How to architect a reusable component that uses mobservable internally, but integrates with non-mobservable components - should store observables in component state and use an unwrap function to pass data out?
+* Transactions and views - this is related to the potential issue in https://github.com/mweststrate/mobservable/issues/67. Should `get` be used or not? What about @computed? Currently, I'm finding that I need to cache the transformed nodes and use shallowCompare to see if they changed (which may be a bug or a problem that this pitfall advice will solve)
+
 
 **Tips and Tricks / Cool Stuff**
 * Debugging
