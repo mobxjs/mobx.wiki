@@ -51,6 +51,7 @@
 
 _Renaming_
 * autorun -> reactive (?)
+* autorunUntil -> when
 
 _Deprecations_
 * observable (type) - show that it can be replaced with 'extend' and / or decorators
