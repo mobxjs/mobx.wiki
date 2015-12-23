@@ -49,6 +49,9 @@
 
 **Upgrading Guide to V2**
 
+_Changed Behavior_
+* fastArray
+
 _Renaming_
 * autorun -> reactive (?)
 * autorunUntil -> when
