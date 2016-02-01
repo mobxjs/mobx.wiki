@@ -1,3 +1,6 @@
+**Configuration**
+* Babel 6 - "plugins": ["transform-decorators-legacy"]
+
 **Background and Fundamentals**
 * Philosophy, terminology, key concepts, benefits, thinking in Mobservable (maximize computations, minimize state size) 
 * Amazing Examples - demonstrate the the advantages / differences
