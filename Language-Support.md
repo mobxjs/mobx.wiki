@@ -15,7 +15,7 @@ class Todo {
 }
 ```
 
-Instance fields and decorators can can be enabled in Babel via the [transform-class-properties](https://www.npmjs.com/package/babel-plugin-transform-class-properties) and [transform-decorators-legacy plugin](https://www.npmjs.com/package/babel-plugin-transform-decorators-legacy).
+Instance fields and decorators can be enabled in Babel via the [transform-class-properties](https://www.npmjs.com/package/babel-plugin-transform-class-properties) and [transform-decorators-legacy plugin](https://www.npmjs.com/package/babel-plugin-transform-decorators-legacy).
 
 ### ES6
 
