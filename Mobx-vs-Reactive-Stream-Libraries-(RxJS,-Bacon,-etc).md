@@ -39,7 +39,7 @@ const displayStream = person.nickname.combineLatest(this.nickname, this.firstnam
 
 These two observables have roughly the same behavior, and by roughly I mean that there are several differences because MobX applies transparent reactive programming.
 In MobX you hardly have operators, as stuff is normally combined through normal javascript constructions (there are two operators; for throttling and for self closing 'streams')
-In MobX you don't define the dependencies of the derivation, in RxJs you need to do this using combineLatest or any other operator.
+In MobX you don't define the dependencies of the derivation, in RxJS you need to do this using combineLatest or any other operator.
 
 MobX will automatically stop listening to observables that are not actively in use. So if the person has a nickname, the first- and lastname are not relevant for the outcome of the function and hence they won't be observed.
 This means that the derivation (or map function) won't be executed if the first name changes when using MobX, but in the RxJS case the map will be executed. 
@@ -49,14 +49,14 @@ This is similar to the concept of [Hot vs. Cold](https://github.com/Reactive-Ext
 If the nickname was to be assigned a new, but not a different value, in MobX the derivation would not be executed either (as the result would be the same), but in RxJS it would be executed (which you could fix by introducing distinctUntilChanged on all streams). There are times when you may want a repeated value notification to react to, this is something outside of the scope of MobX and in such cases of values over time, reactive streams can accomplish this task.
 
 That are some differences which are not displayed in this concrete example, but to name a few more:
-MobX will evaluate computations glitch free, something RxJs cannot do, streams that are in a diamond relation...
+MobX will evaluate computations glitch free, something RxJS cannot do, streams that are in a diamond relation...
 ```
 (x = a.combine(b), y = a.combine(c), z = x.combine(y))
 ```
 will emit temporarily inconsistent values.
 
 MobX has first class support for efficiently working with complex data structures like objects, arrays and maps.
-Now this might sound like RxJs is a bad thing, but it isn't! As said, the libs are complementary. 
+Now this might sound like RxJS is a bad thing, but it isn't! As said, the libs are complementary. 
 
 So, in summary, when should you use stream libraries over MobX? 
 Answer: when time or history plays an important role. The above examples is where MobX shines; if you can derive it from the state you have now, transparent reactive programming is a lot easier and more consistent due to the transparent tracking and support for complex object models. You don't have to learn operators and dependencies are tracked automatically. 
@@ -70,8 +70,8 @@ And surprisingly, there are cases when these two concepts can combine together r
 For example, if you want to throttle the user input before updating the state and the rest of the app. 
 You could accomplish this with a workflow like this: 
 ```
-DOM events -> RxJs -> Update state -> MobX -> Update UI
+DOM events -> RxJS -> Update state -> MobX -> Update UI
 ```
 People have been using such a workflow and it's extremely powerful.
 
-As shown in [rx-mobx](https://github.com/chicoxyzzy/rx-mobx), connecting RxJs streams to MobX observables and vice versa is actually pretty straight forward!
+As shown in [rx-mobx](https://github.com/chicoxyzzy/rx-mobx), connecting RxJS streams to MobX observables and vice versa is actually pretty straight forward!
