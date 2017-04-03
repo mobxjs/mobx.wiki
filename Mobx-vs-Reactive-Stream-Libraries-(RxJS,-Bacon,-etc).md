@@ -74,4 +74,4 @@ DOM events -> RxJS -> Update state -> MobX -> Update UI
 ```
 People have been using such a workflow and it's extremely powerful.
 
-As shown in [rx-mobx](https://github.com/chicoxyzzy/rx-mobx), connecting RxJS streams to MobX observables and vice versa is actually pretty straight forward!
+As shown in [mobx-utils](https://github.com/mobxjs/mobx-utils#tostream), connecting RxJS streams to MobX observables and vice versa is actually pretty straight forward!
