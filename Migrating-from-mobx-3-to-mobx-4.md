@@ -1,6 +1,6 @@
 # General overview of the changes
 
-The migration guide is pretty long an big. Sorry for that :-). The good news: most of the things you have probably never heard of. But the list should be complete. MobX 4 will detect most incorrect / deprecated api usages at runtime, so the easiest approach is to just upgrade, and use this list for trouble shooting. If you have TypeScript (or Flow) enabled in your project, most deprecated api's will already flagged at compile time.
+The migration guide is pretty long and big. Sorry for that :-). The good news: most of the things you have probably never heard of. But the list should be complete. MobX 4 will detect most incorrect / deprecated api usages at runtime, so the easiest approach is to just upgrade, and use this list for trouble shooting. If you have TypeScript (or Flow) enabled in your project, most deprecated api's will already flagged at compile time.
 
 MobX 4 dropped all api's that were already deprecated in MobX 3. So make sure you don't have any deprecation warnings before upgrading :)
 
