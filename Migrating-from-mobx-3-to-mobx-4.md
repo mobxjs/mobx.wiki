@@ -59,6 +59,25 @@ Many things have moved from the `extras` namespace. If they are prefixed with `_
 The decorators `observable.ref`, `observable.shallow`, `observable.deep`, `observable.struct` can no longer be used as functions, instead, we made the api more consistent by always using these decorators really as decorators.
 For example, `observable.object` and `extendObservable` now support a `decorators` parameter.
 
+One should use the decorators parameter where in Mobx 3 decorators were used as object modifiers. For example:
+
+```javascript
+// MobX 3
+const myObject = observable({
+  name: "Michel",
+  profile: observable.ref(someDataFetchingPromise)
+})
+
+// MobX 4
+const myObject = observable({
+  name: "Michel",
+  profile: someDataFetchingPromise
+}, {
+  // specify the decorators. 'observable' is the default, so we only mention 'profile':
+  profile: observable.ref   // n.b.; no ()!
+})
+```
+
 The advantage is that the usage between `@decorator` and `decorator` is now consistent, and they can always be called in the same way and with the same arguments. For example, the following examples now achieve all the same, and you will notice it is much easier to switch between different syntaxes or ways of creating objects:
 
 ```javascript
