@@ -12,6 +12,8 @@ The `observable.*` api has been simplified and made more uniform. Also, decorato
 
 Most api's are simplified. Many api's took for example optionally a `name` as first argument, and some addition flags as last arguments. Almost all api's have moved to required arguments up front, and then an object with optional flags. This makes the api simpler and easier to read.
 
+For typescript users, `tslib` should be set to `es6` in the config (compilation target can still be ES5)
+
 # Things that have been removed
 
 `shareGlobalState` has been removed. There are enough ways to setup a project with shared MobX properly :).
@@ -164,7 +166,7 @@ decorate(Todo, {
 | `observable.shallowObject(values)` | `observable.map(values, {}, { deep: false)` | Note the empty object as second argument, which can contain decorators (see above) |
 | `extendObservable(target, props, moreProps, evenMoreProps)` | `extendObservable(target, {...props, ...moreProps, ...evenMoreProps)` | `extendObservable` no longer accepts multiple bags of properties. Rather, merge then first, then extend the target.
 | `extendShallowObservable(target, props)` | `extendObservable(target, props, {}, { deep: false)` | Note the empty object as third argument, which can contain decorators (see the release notes) |
-| `@computed.equals(compareFn)` | `computed({ equals: compareFn })` ||
+| `@computed.equals(compareFn)` | `@computed({ equals: compareFn })` ||
 | `autorunAsync(fn, delay)`| `autorun(fn, { delay: delay })` ||
 | `autorun(name, fn)` | `autorun(fn, { name: name })` ||
 | `when(name, predicate, effect)` | `when(predicate, effect, { name: name })` ||
