@@ -16,7 +16,7 @@ For typescript users, `tslib` should be set to `es6` in the config (compilation 
 
 # Things that have been removed
 
-_Note; many things that were removed were removed to make the api surface smaller. If you thing some feature shouldn't have been removed, feel free to open an issue!_
+_Note; many things that were removed were removed to make the api surface smaller. If you think some feature shouldn't have been removed, feel free to open an issue!_
 
 `shareGlobalState` has been removed. There are enough ways to setup a project with shared MobX properly :).
 
