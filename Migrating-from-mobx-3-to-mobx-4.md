@@ -123,6 +123,7 @@ const todo = observable.object({
         this.title = t
     }
 }, {
+    // title: observable can be omitted, it is the default when using observable.object / extendobservable
     ref: observable.ref,
     expensive: computed({ requiresReaction: true }),
     setTitle: action,
@@ -150,6 +151,7 @@ class Todo {
     }
 }
 decorate(Todo, {
+    title: observable,
     ref: observable.ref,
     expensive: computed({ requiresReaction: true }),
     setTitle: action,
