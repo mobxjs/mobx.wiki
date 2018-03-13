@@ -162,12 +162,12 @@ decorate(Todo, {
 | Old api | New api | Notes |
 | ------ | ---- | ----|
 | `observable(primitive value)` | `observable.box(primitive value)` | As decorator `@observable` still works the same (also for primtive values). If the value is a _plain object_, _array_, or _ES6 Map_, `observable(value)` will keep working as is |
-| `observable(class instance)` | `observable.box(class instance)` | As decorator `@observable` still works the same (also for primtive values). If the value is a _plain object_, _array_, or _ES6 Map_, `observable(value)` will keep workign as is |
+| `observable(class instance)` | `observable.box(class instance)` | As decorator `@observable` still works the same (also for primitive values). If the value is a _plain object_, _array_, or _ES6 Map_, `observable(value)` will keep working as is |
 | `observable.shallowArray(values)` | `observable.array(values, { deep: false })` ||
-| `observable.shallowMap(values)` | `observable.map(values, { deep: false)` ||
-| `observable.shallowObject(values)` | `observable.map(values, {}, { deep: false)` | Note the empty object as second argument, which can contain decorators (see above) |
-| `extendObservable(target, props, moreProps, evenMoreProps)` | `extendObservable(target, {...props, ...moreProps, ...evenMoreProps)` | `extendObservable` no longer accepts multiple bags of properties. Rather, merge then first, then extend the target.
-| `extendShallowObservable(target, props)` | `extendObservable(target, props, {}, { deep: false)` | Note the empty object as third argument, which can contain decorators (see the release notes) |
+| `observable.shallowMap(values)` | `observable.map(values, { deep: false })` ||
+| `observable.shallowObject(values)` | `observable.map(values, {}, { deep: false })` | Note the empty object as second argument, which can contain decorators (see above) |
+| `extendObservable(target, props, moreProps, evenMoreProps)` | `extendObservable(target, {...props, ...moreProps, ...evenMoreProps})` | `extendObservable` no longer accepts multiple bags of properties. Rather, merge then first, then extend the target.
+| `extendShallowObservable(target, props)` | `extendObservable(target, props, {}, { deep: false })` | Note the empty object as third argument, which can contain decorators (see the release notes) |
 | `@computed.equals(compareFn)` | `@computed({ equals: compareFn })` ||
 | `autorunAsync(fn, delay)`| `autorun(fn, { delay: delay })` ||
 | `autorun(name, fn)` | `autorun(fn, { name: name })` ||
