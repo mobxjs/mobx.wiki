@@ -131,7 +131,7 @@ const todo = observable.object({
 })
 
 // Maybe you have classes, but no decorator syntax enabled. Don't worry, with MobX 4 you don't have to fall back to
-// `extendObservable` in the constructor! Instead, just declare the fields and use `mobx.decorate` to ehance the prototype:
+// `extendObservable` in the constructor! Instead, just declare the fields and use `mobx.decorate` to enhance the prototype:
 class Todo {
     title = "test"
     promise = somePromise
