@@ -1,1 +1,1 @@
-Welcome to the mobservable wiki!
+Welcome to the MobX wiki!
