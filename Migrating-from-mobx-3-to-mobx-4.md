@@ -6,7 +6,7 @@ MobX 4 dropped all api's that were already deprecated in MobX 3. So make sure yo
 
 The `extras` namespace is removed, and all methods are now exposed at top level in the package. This allows for better tree shaking by tools like rollup or webpack.
 
-MobX 4 introduces separation between the production and non production build. The production build strips most typechecks, resulting in a faster and smaller build. Make sure to substitute `process.env.NODE_ENV = "production"` in your build process! If you are using MobX in a react project, you most probably already have set this up. Otherwise, they idea is explained [here](https://reactjs.org/docs/add-react-to-an-existing-app.html). 
+MobX 4 introduces separation between the production and non production build. The production build strips most typechecks, resulting in a faster and smaller build. Make sure to substitute `process.env.NODE_ENV = "production"` in your build process! If you are using MobX in a react project, you most probably already have set this up. Otherwise, the idea is explained [here](https://reactjs.org/docs/add-react-to-an-existing-app.html). 
 
 The `observable.*` api has been simplified and made more uniform. Also, decorators can now be used both with decorator syntax enabled and disabled. For 80 - 90% the api will remain the same as in MobX 3, but for edge cases you will have to change some stuff.
 
