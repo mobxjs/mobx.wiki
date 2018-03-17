@@ -28,7 +28,7 @@ Passing a `context` (`this`) argument to `autorun`, `reaction`, `runInAction` et
 
 `ObservableMap` is no longer exposed as constructor, use `observable.map` or `isObservableMap` instead
 
-The `default` export of mobx is no longer exposed. This means you can no longer do `import mobx from "mobx"`. Instead, export things explicitly: `import { observable } from "mobx"`. (Or use `import * as mobx from "mobx"` and kill tree-shaking)
+The `default` export of mobx is no longer exposed. This means you can no longer do `import mobx from "mobx"`. Instead, import things explicitly: `import { observable } from "mobx"`. (Or use `import * as mobx from "mobx"` and kill tree-shaking)
 
 # Things that just have moved..
 
