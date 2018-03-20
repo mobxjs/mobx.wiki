@@ -49,7 +49,7 @@ Many things have moved from the `extras` namespace. If they are prefixed with `_
 | `extras.getGlobalState` | `_getGlobalState` |
 | `extras.getObserverTree` | `getObserverTree` |
 | `extras.interceptReads` | `_interceptReads`
-| `extras.isComputingDerivation` | `isComputingDerivation`
+| `extras.isComputingDerivation` | `_isComputingDerivation`
 | `extras.isolateGlobalState()` | `configure({ isolateGlobalState: true })` ||
 | `extras.onReactionError` | `onReactionError` ||
 | `extras.reserveArrayBuffer(number)` | `configure({ arrayBuffer: number })` ||
