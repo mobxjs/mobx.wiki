@@ -48,7 +48,7 @@ This is similar to the concept of [Hot vs. Cold](https://github.com/Reactive-Ext
 
 If the nickname was to be assigned a new, but not a different value, in MobX the derivation would not be executed either (as the result would be the same), but in RxJS it would be executed (which you could fix by introducing distinctUntilChanged on all streams). There are times when you may want a repeated value notification to react to, this is something outside of the scope of MobX and in such cases of values over time, reactive streams can accomplish this task.
 
-That are some differences which are not displayed in this concrete example, but to name a few more:
+There are some differences which are not displayed in this concrete example, but to name a few more:
 MobX will evaluate computations glitch free, something RxJS cannot do, streams that are in a diamond relation...
 ```
 (x = a.combine(b), y = a.combine(c), z = x.combine(y))
