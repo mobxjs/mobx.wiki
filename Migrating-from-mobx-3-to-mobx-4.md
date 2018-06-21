@@ -182,7 +182,7 @@ decorate(Todo, {
 
 ## Other things that have changed
 
-MobX now requires `Map` to be globally available. Make sure to polyfill them in older browser versions. (In practice, IE 10 and older)
+MobX now requires `Map` to be globally available. Make sure to polyfill them in older browser versions. (In practice, IE 10 and older).  When using `observable.map()` and serializing, you may need to update your code.  `observableMap.toJS()` now returns a shallow instance of `Map`.  To keep the behavior of creating a plain JavaScript object, use `observableMap.toJSON()`
 
 `extendObservable` can no longer redeclare existing properties. It can only introduce new properties. Use `set` instead to introduce new properties *or* update existing ones
 
